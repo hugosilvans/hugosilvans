@@ -1,8 +1,8 @@
-# Olá! Eu sou o Hugo 👋
+# Olá! Eu sou o Hugo 
 
-Sou estudante de Ciência da Computação na UCB e estagiário de TI. Tenho interesse em qualidade de software e testes de APIs. No [projeto de cadastro de produtos](https://github.com/hugosilvans/angular-crud-api), você encontra a coleção do Postman para testar as operações da API.
+Sou estudante de Ciência da Computação na UCB e estagiário de TI. Tenho interesse em qualidade de software e teste de software.
 
-## Projetos em destaque
+## Projetos
 
 ### [Classificador de chamados de TI — Machine Learning](https://github.com/hugosilvans/classificador-chamados-ml)
 
